@@ -1,4 +1,3 @@
-Welcome to the stethoscope wiki!
 ### Colores del cable
 
 Colores de los cables que salen del conector de 2x3. La columna placa indica el tramo de cable que va desde la placa al conector DIN. La columna cable el tramo desde el conector DIN hasta la Stellaris.
